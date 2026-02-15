@@ -1,6 +1,6 @@
 # CodeAlpha_Chatbot
 🤖 CodeAlpha – AI Chatbot
-✅ Task 4: Making a Chatbot
+✅ Task 2: Making a Chatbot
 
 An AI-powered chatbot developed as part of the CodeAlpha Internship – Task 4.
 This chatbot provides instant responses to user queries and can be integrated into websites for commercial use.
